@@ -1,0 +1,18 @@
+# Core (always needed)
+pydantic>=2.5
+pyyaml>=6.0
+scikit-learn>=1.3
+
+# Evaluation reporting
+pandas>=2.0
+matplotlib>=3.7
+
+# Demo UI + PDF ingest
+streamlit>=1.30
+pdfplumber>=0.10
+
+# Tests
+pytest>=7.4
+
+# Optional: live LLM adapter (used automatically if ANTHROPIC_API_KEY is set)
+anthropic>=0.39

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: contract-triage-assistant
+    runtime: python
+    buildCommand: pip install -e ".[app,llm,eval]"
+    startCommand: streamlit run src/contract_triage/interface/streamlit_app.py --server.port $PORT --server.address 0.0.0.0
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: PYTHON_VERSION
+        value: "3.11"
+    plan: free

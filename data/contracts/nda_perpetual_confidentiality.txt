@@ -1,0 +1,21 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into between Acme Holdings Ltd ("Party A") and PortSwigger Ltd ("Party B").
+
+1. Purpose. The parties wish to explore a potential business relationship and may disclose Confidential Information to one another for that purpose.
+
+2. Confidential Information. "Confidential Information" means non-public information disclosed by one party to the other, whether orally or in writing, that is designated as confidential or would reasonably be understood to be confidential.
+
+3. Obligations. The confidentiality obligations apply mutually to both parties, each acting as discloser and recipient of Confidential Information.
+
+4. Term. This Agreement shall have a term of 2 (two) years from the Effective Date.
+
+5. Survival. The confidentiality obligations shall survive in perpetuity.
+
+6. Liability. Each party's aggregate liability under this Agreement shall be capped at an amount equal to 12 months' fees.
+
+7. Governing Law. This Agreement shall be governed by the laws of England and Wales.
+
+8a. Assignment. Neither party may assign this Agreement without the other party's prior written consent.
+
+8. Entire Agreement. This Agreement constitutes the entire agreement between the parties regarding its subject matter.

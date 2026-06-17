@@ -1,0 +1,102 @@
+nda_clean.txt:
+  contract_type: mutual_nda
+  flags:
+    assignment_requires_consent: green
+    confidentiality_duration_years: green
+    governing_law: green
+    liability_cap_months: green
+    mutual: green
+    term_years: green
+nda_eu_silent_assignment.txt:
+  contract_type: mutual_nda
+  flags:
+    assignment_requires_consent: amber
+    confidentiality_duration_years: green
+    governing_law: amber
+    liability_cap_months: green
+    mutual: green
+    term_years: amber
+nda_long_term.txt:
+  contract_type: mutual_nda
+  flags:
+    assignment_requires_consent: green
+    confidentiality_duration_years: green
+    governing_law: green
+    liability_cap_months: green
+    mutual: green
+    term_years: red
+nda_one_sided.txt:
+  contract_type: mutual_nda
+  flags:
+    assignment_requires_consent: green
+    confidentiality_duration_years: green
+    governing_law: green
+    liability_cap_months: red
+    mutual: red
+    term_years: green
+nda_perpetual_confidentiality.txt:
+  contract_type: mutual_nda
+  flags:
+    assignment_requires_consent: green
+    confidentiality_duration_years: red
+    governing_law: green
+    liability_cap_months: green
+    mutual: green
+    term_years: green
+nda_us_law.txt:
+  contract_type: mutual_nda
+  flags:
+    assignment_requires_consent: green
+    confidentiality_duration_years: green
+    governing_law: red
+    liability_cap_months: green
+    mutual: green
+    term_years: green
+of_auto_renewal_trap.txt:
+  contract_type: order_form
+  flags:
+    auto_renewal_notice_days: red
+    governing_law: green
+    liability_cap_months: green
+    payment_terms_days: green
+    termination_notice_days: green
+of_clean.txt:
+  contract_type: order_form
+  flags:
+    auto_renewal_notice_days: green
+    governing_law: green
+    liability_cap_months: green
+    payment_terms_days: green
+    termination_notice_days: green
+of_long_payment.txt:
+  contract_type: order_form
+  flags:
+    auto_renewal_notice_days: green
+    governing_law: green
+    liability_cap_months: green
+    payment_terms_days: red
+    termination_notice_days: green
+of_short_payment.txt:
+  contract_type: order_form
+  flags:
+    auto_renewal_notice_days: green
+    governing_law: green
+    liability_cap_months: green
+    payment_terms_days: red
+    termination_notice_days: amber
+of_uncapped_liability.txt:
+  contract_type: order_form
+  flags:
+    auto_renewal_notice_days: green
+    governing_law: green
+    liability_cap_months: red
+    payment_terms_days: green
+    termination_notice_days: green
+of_us_law_45day.txt:
+  contract_type: order_form
+  flags:
+    auto_renewal_notice_days: green
+    governing_law: red
+    liability_cap_months: green
+    payment_terms_days: amber
+    termination_notice_days: green

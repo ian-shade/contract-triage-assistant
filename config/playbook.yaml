@@ -1,0 +1,95 @@
+# PortSwigger contract playbook (illustrative).
+#
+# Each rule grades one position to GREEN (standard, auto-clear), AMBER (acceptable
+# fallback, light human glance) or RED (must be reviewed/redlined by a lawyer).
+# Editing positions here re-tunes the assistant with no code change.
+#
+# Rule kinds:
+#   numeric      lower-is-better; GREEN if <= green_max, AMBER if <= amber_max, else RED
+#   band         GREEN inside green_range, AMBER inside amber_range, else RED
+#   categorical  GREEN if value in green[], AMBER if in amber[], else RED
+#   boolean      GREEN if value == expected, else on_mismatch
+# `missing` sets the level used when the position is absent from the document.
+
+contract_types:
+
+  mutual_nda:
+    rules:
+      - field: governing_law
+        kind: categorical
+        description: "Governing law should be England & Wales"
+        green: [england_wales]
+        amber: [eu]
+        missing: amber
+
+      - field: mutual
+        kind: boolean
+        description: "The NDA must be mutual (two-way)"
+        expected: true
+        on_mismatch: red
+        missing: amber
+
+      - field: term_years
+        kind: numeric
+        description: "Agreement term should be 3 years or less"
+        green_max: 3
+        amber_max: 5
+        missing: amber
+
+      - field: confidentiality_duration_years
+        kind: numeric
+        description: "Confidentiality should survive no more than 5 years"
+        green_max: 5
+        amber_max: 7
+        missing: amber
+
+      - field: liability_cap_months
+        kind: numeric
+        description: "Liability should be capped (<= 12 months equivalent)"
+        green_max: 12
+        amber_max: 24
+        missing: amber
+
+      - field: assignment_requires_consent
+        kind: boolean
+        description: "Assignment should require the other party's prior consent"
+        expected: true
+        on_mismatch: amber
+        missing: amber
+
+  order_form:
+    rules:
+      - field: governing_law
+        kind: categorical
+        description: "Governing law should be England & Wales"
+        green: [england_wales]
+        amber: [eu]
+        missing: amber
+
+      - field: payment_terms_days
+        kind: band
+        description: "Payment terms should be ~30 days (16-30 standard)"
+        green_range: [16, 30]
+        amber_range: [31, 45]
+        missing: amber
+
+      - field: liability_cap_months
+        kind: numeric
+        description: "Liability should be capped at 12 months' fees"
+        green_max: 12
+        amber_max: 24
+        missing: red
+
+      - field: auto_renewal_notice_days
+        kind: numeric
+        description: "Notice to exit auto-renewal should be <= 30 days"
+        green_max: 30
+        amber_max: 60
+        missing: amber
+
+      - field: termination_notice_days
+        kind: numeric
+        description: "Termination notice should be <= 30 days"
+        green_max: 30
+        amber_max: 90
+        missing: amber

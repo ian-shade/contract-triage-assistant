@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contract-triage-assistant"
+version = "0.1.0"
+description = "AI-assisted first-pass triage for standard commercial contracts (NDAs, order forms)."
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.5",
+    "pyyaml>=6.0",
+    "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+# The live LLM adapter. Without this/an API key, the offline stub is used.
+llm = ["anthropic>=0.39"]
+# The demo UI and PDF ingest.
+app = ["streamlit>=1.30", "pdfplumber>=0.10"]
+# Evaluation reporting.
+eval = ["pandas>=2.0", "matplotlib>=3.7"]
+# Tests.
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+contract-triage = "contract_triage.interface.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

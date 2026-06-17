@@ -1,0 +1,76 @@
+# The team's past edits - "the questions and edits we've seen before".
+# Retrieved by field + similarity to propose familiar language for a flagged
+# position instead of drafting from scratch. Grows as the team reviews more.
+
+precedents:
+  - field: governing_law
+    issue: "Counterparty proposed a foreign governing law (US/other) instead of England & Wales."
+    standard_position: "England & Wales, courts of England with exclusive jurisdiction."
+    suggested_language: >-
+      This Agreement and any dispute arising out of it shall be governed by the
+      laws of England and Wales, and the parties submit to the exclusive
+      jurisdiction of the courts of England and Wales.
+
+  - field: mutual
+    issue: "Agreement is one-way / unilateral; obligations fall only on one party."
+    standard_position: "Confidentiality obligations must be mutual."
+    suggested_language: >-
+      The confidentiality obligations in this Agreement shall apply mutually to
+      both parties, each acting as Discloser and Recipient in respect of its own
+      Confidential Information.
+
+  - field: term_years
+    issue: "Agreement term is longer than three years."
+    standard_position: "Term of 3 years or less."
+    suggested_language: >-
+      This Agreement shall remain in force for a term of three (3) years from the
+      Effective Date, unless terminated earlier in accordance with its terms.
+
+  - field: confidentiality_duration_years
+    issue: "Confidentiality obligations are perpetual or run beyond five years."
+    standard_position: "Confidentiality survives for no more than 5 years."
+    suggested_language: >-
+      The obligations of confidentiality shall survive termination of this
+      Agreement for a period of five (5) years, after which they shall cease,
+      save for trade secrets which remain protected for as long as they qualify
+      as such.
+
+  - field: liability_cap_months
+    issue: "Liability is uncapped or the cap materially exceeds 12 months' fees."
+    standard_position: "Liability capped at 12 months' fees; usual carve-outs only."
+    suggested_language: >-
+      Save for liability that cannot be excluded at law, each party's aggregate
+      liability under this Agreement shall not exceed the total fees paid or
+      payable in the twelve (12) months preceding the event giving rise to the
+      claim.
+
+  - field: assignment_requires_consent
+    issue: "Assignment clause is silent or permits free assignment without consent."
+    standard_position: "No assignment without the other party's prior written consent."
+    suggested_language: >-
+      Neither party may assign or transfer this Agreement, in whole or in part,
+      without the prior written consent of the other party (such consent not to
+      be unreasonably withheld), save to a successor of substantially all of its
+      business.
+
+  - field: payment_terms_days
+    issue: "Payment terms deviate from 30 days (too long, or unusually short)."
+    standard_position: "Net 30 days from date of a valid invoice."
+    suggested_language: >-
+      All undisputed invoices shall be payable within thirty (30) days of the
+      date of a valid invoice.
+
+  - field: auto_renewal_notice_days
+    issue: "Auto-renewal requires an unreasonably long notice window to exit."
+    standard_position: "Exit notice for auto-renewal of 30 days or less."
+    suggested_language: >-
+      This Agreement shall renew for successive 12-month terms unless either
+      party gives written notice of non-renewal at least thirty (30) days before
+      the end of the then-current term.
+
+  - field: termination_notice_days
+    issue: "Termination-for-convenience notice period is longer than 30 days."
+    standard_position: "Termination on 30 days' written notice."
+    suggested_language: >-
+      Either party may terminate this Agreement for convenience on thirty (30)
+      days' prior written notice to the other party.

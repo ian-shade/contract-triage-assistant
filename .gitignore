@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.env
+_upload.pdf
+evals/results/
+.venv/
+venv/
+.streamlit
+/.pytest_cache

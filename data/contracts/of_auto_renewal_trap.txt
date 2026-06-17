@@ -1,0 +1,17 @@
+ORDER FORM
+
+This Order Form is entered into between PortSwigger Ltd ("Supplier") and Globex Corporation ("Customer") for the provision of the Services described below.
+
+1. Services and Fees. The Supplier shall provide the subscription Services set out in Schedule 1 in consideration for the Fees stated therein.
+
+2. Payment Terms. Payment shall be made within 30 days of the date of a valid invoice.
+
+3. Term and Renewal. This Order Form shall commence on the Effective Date and shall automatically renew for successive twelve-month terms unless either party gives notice of non-renewal at least 90 days before the end of the then-current term.
+
+4. Termination. Either party may terminate this Order Form for convenience on 30 days' written notice.
+
+5. Liability. The Supplier's aggregate liability under this Order Form shall be capped at an amount equal to 12 months' fees.
+
+6. Governing Law. This Order Form shall be governed by the laws of England and Wales.
+
+7. Entire Agreement. This Order Form, together with its Schedules, constitutes the entire agreement between the parties.
